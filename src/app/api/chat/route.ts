@@ -1,5 +1,6 @@
 import { NextRequest } from 'next/server';
 
+export const runtime = 'edge';
 // 智能体配置
 const COZE_API_URL = 'https://k2bxknkynn.coze.site/stream_run';
 const COZE_PROJECT_ID = '7609923282934054963';
